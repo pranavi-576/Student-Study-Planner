@@ -1,0 +1,143 @@
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4ff;
+    color: #333;
+}
+
+h1 {
+    color: #254a91;
+    font-size: 32px;
+}
+
+h2 {
+    color: #254a91;
+    margin-top: 30px;
+}
+
+p {
+    color: #666;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+h3 {
+    color: #254a91;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #356ac3;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #254a91;
+}
+
+.dashboard {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 150px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.card h3 {
+    font-size: 16px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #356ac3;
+}
+
+li {
+    margin: 15px 0;
+}
+
+li button {
+    margin-left: 8px;
+}
+
+.progress-container {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background: #28a745;
+    transition: width 0.5s;
+}
+
+#progressText {
+    font-weight: bold;
+    margin-top: 10px;
+}
+#motivationMessage {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.weekly-summary {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.weekly-summary h2 {
+    color: #2563eb;
+}
+
+.weekly-summary p {
+    font-size: 16px;
+    margin: 12px;
+}

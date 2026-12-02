@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Study Planner</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Student Study Planner</h1>
+
+    <p>Plan your studies and achieve your goals!</p>
+
+    <h2>My Dashboard</h2>
+    <div class="weekly-summary">
+
+    <h2>My Weekly Summary</h2>
+
+    <p>Total Weekly Tasks: <span id="weeklyTotal">0</span></p>
+
+    <p>Completed This Week: <span id="weeklyCompleted">0</span></p>
+
+    <p>Pending This Week: <span id="weeklyPending">0</span></p>
+
+</div>
+
+<div class="container">
+
+    <h2>My Study Timetable</h2>
+
+    <input type="text"
+    id="timeSubject"
+    placeholder="Enter subject">
+
+    <input type="time"
+    id="studyTime">
+<button type="button" onclick="addTimetable()">Add Timetable</button>
+
+    <ul id="timetableList"></ul>
+
+</div>
+
+<div class="progress-container">
+
+    <h3>My Study Progress</h3>
+
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+
+    <p id="progressText">0% Completed</p>
+<p id="motivationMessage">
+    Let's start studying. You can do it!
+</p>
+</div>
+<div class="dashboard">
+
+    <div class="card">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Completed Tasks</h3>
+        <p id="completedTasks">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending Tasks</h3>
+        <p id="pendingTasks">0</p>
+    </div>
+
+</div>
+
+    <div class="container">
+
+        <h3>Add Study Task</h3>
+
+        <input type="text"
+        id="subject"
+        placeholder="Enter subject">
+
+        <input type="text"
+        id="topic"
+        placeholder="Enter study topic">
+
+        <input type="date"
+        id="date">
+<select id="priority">
+    <option value="High">High Priority</option>
+    <option value="Medium" selected>Medium Priority</option>
+    <option value="Low">Low Priority</option>
+</select>
+        <button onclick="addTask()">Add Task</button>
+
+        <h3>My Study Tasks</h3>
+
+<input type="text"
+id="searchInput"
+placeholder="Search your tasks..."
+onkeyup="searchTasks()">
+
+<ul id="taskList"></ul>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
